@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form & Card Column</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  /* Container for column layout */
+  .container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* Space between form & card */
+    align-items: center;
+  }
+
+  form {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 300px;
+  }
+
+  form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s ease;
+  }
+
+  form input:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 5px rgba(74,144,226,0.3);
+  }
+
+  form button,
+  form input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background: #4a90e2;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  form button:hover,
+  form input[type="submit"]:hover {
+    background: #357ab8;
+  }
+
+  .card {
+    background: white;
+    width: 320px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+   
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  }
+
+  .card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+
+  .main {
+    padding: 20px;
+    text-align: center;
+    background-color: #333;
+    
+  }
+
+  .main h1 {
+    font-size: 22px;
+    margin: 10px 0 5px;
+    color: white;
+  }
+
+  .main h2 {
+    font-size: 16px;
+    font-weight: normal;
+    color: white;
+    margin-bottom: 8px;
+  }
+
+  .main h3 {
+    display: inline-block;
+    background: #4a90e2;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+
+  .main p {
+    font-size: 14px;
+    color: #fff;
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <form>
+     <input type="text" placeholder="Enter yoru Image Link"  >
+    <input type="text" placeholder="Enter the name.">
+    <input type="text" placeholder="Enter the Profession.">
+    <input type="text" placeholder="Enter your Intro">
+   
+    <input type="submit">
+  </form>
+
+  <!-- <div class="card">
+    <div class="main">
+      <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3Hv6iGG5mrI76aruo7gRz7BTVzMs1SV2wo6hi-ohzY7bF6bxFCYLTqNsCO8GdB8jt2lHehNqcpDfRNYEJ-utWtQ" alt="">
+      <h1>Muhammad Zaki</h1>
+      <h2>Software Developer</h2>
+      
+      <h3>2</h3>
+      <p>My name is Muhammad Zaki And I am from Lahore Pakistan. Recntly I complete My graduation from Umt in BSCS.</p>
+    </div>
+  </div> -->
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
